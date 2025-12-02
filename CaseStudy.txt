@@ -1,0 +1,92 @@
+=======
+Introduction(Bintu)-Done
+Context:(Bintu)
+In the rapidly evolving world of computer technology, operating systems (OS) play a foundational role in managing hardware resources, facilitating user interaction, and enabling the execution of application programs. 
+As computer systems have advanced—from mainframes and personal computers to mobile devices and distributed cloud platforms—the complexity and importance of operating systems have grown substantially. 
+Modern computing relies on efficient and secure operating systems to ensure optimal performance, multitasking, and seamless integration between users and machines.
+
+Significance:(Bintu)
+The study of operating systems is vital for understanding how software interacts with hardware to deliver reliable and efficient computing experiences. By exploring the structure, functions, and mechanisms of operating systems, such as process management, memory allocation, file systems, and security protocols, researchers and students gain critical insights into the core principles that govern computer performance. 
+Furthermore, in an era where cybersecurity, virtualization, and parallel computing are paramount, knowledge of operating system design and functionality equips professionals to innovate and address emerging challenges in both academic and industrial contexts.
+Hamandi et al "Cybersecurity Standards in the Context of Operating System: Practical Aspects, Analysis, and Comparisons"(2014) 
+
+Statement of the Operating Systems problem:
+Despite their centrality in computing, many users and developers treat operating systems as opaque systems, focusing on application-level software without understanding the underlying processes that sustain system functionality. This lack of foundational knowledge can lead to inefficiencies, poor system utilization, and vulnerabilities in operating systems and deployment. Therefore, a systematic study of operating systems is necessary to bridge the gap between theoretical concepts and practical implementation, fostering more robust, efficient, and secure computing environments.
+
+Viewpoint Selection of operating systems(Bintu):
+This study adopts a business and societal viewpoint, emphasizing the structural components, operational mechanisms, and design philosophies of modern operating systems through the business and societal aspects. It integrates both theoretical foundations and real-world examples to provide a comprehensive understanding of how operating systems manage resources, ensure system stability, and adapt to emerging technologies such as cloud computing and artificial intelligence.
+ D C. Tsichritzis,  A. Bernstein(2014) 'Book 2 Computer Science and Applied Operating Systems pg.8 Chapter1.2'
+
+
+Historical development
+(Terry) 
+Brief History Operating Systems:
+1940s-1950s:
+Before we explain the history of operating systems, we first need to know what a operating system is, an operating system is a type of software that acts like an interface between the user and the hardware. It is responsible for handling various of tasks and functions of the computer, it also utilizes resources very efficiently, the operate system was also known as the resource manager. The Operating system acts like a government, why does it act like a government? It because the operating system was given authority over everything, it has authority over all resources that the computer system has. The various tasks that are handled by OS are file management, task management, garbage management, memory management etc.
+The early beginnings of computer systems because in the 1940-1950s, computers operated without an operating system (OS). Before the OS programs were manually loaded and run, one at a time this when the first operating system was introduced in 1956. It was called a batch processing system GM-NAA I/O that handled automated Jobs. 
+Batch Operating systems (explained briefly): 
+That batch-processing system as the name implies performed jobs in batches (as the name suggests the batching operating systems does stuff in batches.) Users using batch operating systems do not interact with the computer directly. An example would be a punch card, where an offline device, like punch card and submits it to the computer operator. Once the programmers have left their programs with the operator, they sort the programs with similar needs into batches. The batch operating system is a real-time operating system intended for batch processing. 
+The batch operating system was a major step in the development of general operating systems, which boosted the operating system development in general.
+Timeline:
+1960s:
+Moving unto 1960s this where operating system became to do multiprogramming, aka multitask and they also include timesharing, this allows the CPU to perform more efficiently and work the hardware and software together as a team of sorts.  Systems such as CTSS made in 1961 and Multics made in 1969 were time, so pretty much it allowed multiple users to interact with a single system.
+1970s:
+This is when Unix and Personal computers were developed, the Unix was made in the year 1971, this was when OS design took off, it introduced simplicity, portability and multitasking were introduced along with it. Then in the 1974 personal computer emerged like CP/M and the PC-DOS in the 1981.
+1980s:
+In the 1980s, is when GUI and networking of the computer operating system was introduced, this when the computer we are using right now were introduced like Apple in the 1984s and Microsoft Windows in the 1985. These two are the most popular operating system that we have and still are using till this day
+1990s-Present Day:
+Linux was introduced in the 1991 as an open-source development, this when the Windows and Mac refined GUIs like Linux.
+Mobile OSs like iOS (2007) and Android (2008) dominate.
+Cloud-based and virtualization technologies reshape computing, with OSs like Windows Server and Linux driving innovation
+Finally, is AI integration, but that’s not important as of now.
+I will go over the biggest milestone which is 1980 to 1990s and how Windows and Apple took over.
+Introduction of GUI (1980):
+This is the first time the Growth of GUIS came to be, this is when the OS became more friendly and changed the way people interact with their computer, it provided a computer system visual elements which made user interaction with computer more conformable and user friendly, so it is like Microsoft windows icons, menus and windows.
+Introduction of Networked Systems (1990s):
+At 1980s, the craze of computer networks hit an all-time peak because of a special type of Operating Systems needed to manage the network communication. The OS like Novell NetWare and Windows NT were developed to manage network communication which provide users facility to work in collaborative environment and made file sharing and remote access very easy.
+The last mayor operation systems that current having a phase is AI integration which started in the early 2010s.
+It integrates features of AI technology like Siri, Google assistant and Alexa, this led AI to become more efficient and do more task than a normal human (somewhat). The AI features with operating system create a entire new feature like voice commands, or maybe even predictive text so you won’t have to type everything out in single go and finally AI can also do personalized recommendations.
+And that is the history of Operating systems from the early beginnings in the 1940s to 2010s with AI.
+Reference: History of Operating System - GeeksforGeeks
+
+First Viewpoint Analysis
+(Glauco)
+Operating Systems play a crucial role in todays society, they are an essential part of technology bridging the gap and acting as intermediary between machine hardware and software users, OS not only give support to communication but every facet of technology use, without them it would be more difficult to operate and manage computer systems and we would not have the same speed of information sharing we have today.
+But it wasn’t always like this, the widespread use of computers only got popular in the last 50 years and even before that OS were run by a few select companies. In 1964 IBM introduced to the world the System/360, it was the first software that could run in any other machine in the line without the need to customize the software individually ( IBM, 2025). The company popularized the use PC and their OS, the IBM PC release in 1981 became standard in many large organizations and people with enough capital to afford it.
+While IBM popularized the use of PC it was only after 1984 with the introduction of the Apple’s Macintosh that PC truly spread their roots into society as we know it. The Mac OS by Apple was a turning point in OS with their graphical user interface (GUI), computers became easier to use and more approachable, anyone could now access and use the new technologies with only a basic understanding of it.
+More than 40 years later Apple still holds a good share of the global market for OS, with their iOS and iPadOS it is almost 15% total behind only by Microsoft Windows 31%, and Android in the lead with 38% since more of the smartphones carries their Android OS. 
+Society is heavily influenced by OS and the same could be same that OS are also being influenced by society, the big Techs that operates them are the gatekeeps of entire industries controlling access to the digital world, they shape people’s behaviour and influence how a user interacts with software’s.
+Some applications or programs used by anyone today need to take into consideration the Operational System they are being used with, for example an application program can be designed to only run on IOS or Windows or maybe even every OS’s, but all of them depend on the OS to because they provide an essential service as the intermediary to the hardware.
+By default this crucial technology is made to manage and process a huge quantity of information, many of them being sensitive to outside parties, data that can and sometimes is gathered by the OS manufacturers to use for their own purposes, which brings up social concern about privacy and security, since it’s launch in 2015 Windows 10 get user data without them knowing about it, at the time it would send information to Microsoft even if you turn off Bing’s search and activate software’s privacy protection settings (S Gibbs, 2015).
+Security concerns are however mainly aimed at cyberspace attacks; the big Software companies make an effort every year to update their OS to prevent breaches in their products which hackers take advantage of, Windows despite being one of the most popular desktops are not the most secure, Linux OS often take the lead into that list by being the more trusted then Windows by experts in the field (K Noyes, 2011)
+Operating Systems have deeply transformed from being just another technical component of a computer to being the invisible structure that hold and connect our society together. This Software that manages so many things at once is the cornerstone of many aspects today, from a simple word program to create an article to more important ones like anti-virus all must take into consideration the use of OS, practically everything we use depend on them for they are not just tools anymore but social, economical and even political forces.
+
+REFERENCES:
+
+IBM, 2025 website: https://www.ibm.com/history/system-360
+Gibbs Samuel, 2015, The Guardian. website: https://www.theguardian.com/technology/2015/aug/13/windows-10-sends-identifiable-data-microsoft-despite-privacy-settings?utm_source=chatgpt.com
+Katherine Noyes, 2011, PCworld. Website: https://www.pcworld.com/article/508291/why_linux_is_more_secure_than_windows.html?utm_source=chatgpt.com
+
+
+Ethical Reflection & Improvements - (Terry)
+AI Systems:
+I am going to be talking about the ethical point of view and giving my honest thoughts is it ethical to use operating system or more importantly AI operating system. AI will continue to advance further and will eventually take over everything. Is it ethical for that to happen? If look at what companies are doing, they are replacing everything with AI, they are doing this because AI are fast workers and could make less errors than human, they learn and are quick to adapt. Most AI functions on one task, these proves efficient and more reliable than humans, who need to eat, sleep and rest while the AI can work 24/7 without any break, even if this all sounds good, is it good? Most people will be out of Job and refuses work to get replaced by an AI, we already see this happening, where people are getting replaced on twitter etc. These are the ethical reflections we must look for when disusing when talking about operating system aka AI operating systems, but what improvements should be made to fix these issues? One suggestion may be to limit AI uses in work or at least let it help you when you are struggling, but AI is not all bad it actually helps improve the life of the less fortunate, for example a blind could use an AI robot, to help them around the house whether by cleaning the dishes or sweeping the floor, how about helping them work, like Elon musk developed a brain chip that one day could help people walk. So, we can see that AI can be used to improve the life of others while destroying the life of others by putting them out of a Job. A other considerations about operating systems, would be in IT systems, were the foundation of ethical system design lies in principles rooted in fairness, transparency, accountability and respect for privacy and human right. We should learn to respect human rights when dealing with operating system. We shouldn’t spy on them with a phone or a pc, since it against human right to be seen when doing something private, but we also must hold other people accountable when dealing with AI, like how they steal family voices and use it to do scam out of money, we hear it on news all the time, we also have AI bots messaging you on either WhatsApp or different social medias. So, while yes there are many, good thing to come out of operating systems, good things that come out of operating systems (AI) they are also many bads things that can come out of operating systems. 
+Going over Improvements briefly:
+To briefly go over what operating system needs, we need security enhancement, performance optimization, compatibility, new features and tools and including bug fixes and stability improvements. There are many benefits to using this and introducing these new features in operating systems, to go over it briefly
+Enhanced Productivity: New tools and functionalities introduced through feature updates can streamline tasks and improve your efficiency while using the OS.
+User Experience Improvements: Feature updates often refine the user interface, making it more intuitive and user-friendly. This contributes to an overall positive user experience.
+Bug Fixes and Performance Tweaks: Feature updates address bugs, performance issues, and glitches in existing features, contributing to a smoother and more stable experience.
+More on improvements here: Upgrade Considerations and Feature Updates for Operating Systems — MCSI Library
+
+Conclusion-(Bintu, Hannah)
+In summary, operating systems play a crucial role in how technology supports businesses, individuals, and society. Their **historical development**—from early batch systems to today’s advanced, cloud-ready platforms—shows a continuous push for better performance, security, and usability.
+
+From a business viewpoint, operating systems influence productivity, cost efficiency, and innovation. Companies depend on reliable, secure, and scalable OS environments to support daily operations and stay competitive.
+
+From a societal viewpoint, operating systems shape communication, learning, accessibility, and everyday digital life. At the same time, issues like digital inequality and privacy concerns highlight the need for responsible design.
+
+Through an **ethical reflection**, it is clear that developers and organizations must prioritise privacy, data protection, fairness, and transparency. These values help create trust and ensure technology benefits all users.
+
+Looking ahead, continuous improvements—such as stronger security, better energy efficiency, and support for emerging technologies—are essential. Operating systems will continue to evolve, influencing the digital world and the way society interacts with technology.
+
+
